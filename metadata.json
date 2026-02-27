@@ -1,0 +1,7 @@
+{
+  "name": "San-Tama Town Portal Engine",
+  "description": "A comprehensive local store platform prototype featuring high-end UI/UX, database architecture, and AI-driven analytics for the San-Tama area.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
